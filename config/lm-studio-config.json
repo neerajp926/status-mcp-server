@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "status-mcp-server": {
+      "command": "node",
+      "args": ["/Users/neeraj/workspace/MCP_SERVER/status-mcp-server/src/index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
