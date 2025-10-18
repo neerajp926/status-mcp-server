@@ -1,0 +1,9 @@
+# Log Directory
+
+This directory contains server logs:
+- requests/ - Individual request logs
+- responses/ - Individual response logs  
+- errors/ - Error logs
+- daily/ - Daily consolidated logs
+
+Note: Log files are automatically created by the server.
