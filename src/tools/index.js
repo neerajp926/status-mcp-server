@@ -4,10 +4,12 @@
  */
 
 import { StatusTool } from './statusTool.js';
+import { FlightTool } from './flightTool.js';
 
 // Registry of all available tools
 export const tools = {
-  statusTool: new StatusTool()
+  statusTool: new StatusTool(),
+  flightTool: new FlightTool()
 };
 
 // Get all tool definitions for MCP registration
